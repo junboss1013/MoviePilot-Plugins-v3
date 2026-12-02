@@ -16,7 +16,7 @@ STRM 高速同步（MoviePilot v3 插件）
   - 目标路径强制校验，不允许越出目标根目录。
   - 支持 max_files 限额、dry_run 预演、随时手动停止。
 
-仓库：https://github.com/junboss1013/MoviePilot-Plugins
+仓库：https://github.com/junboss1013/MoviePilot-Plugins-v3
 """
 
 import os

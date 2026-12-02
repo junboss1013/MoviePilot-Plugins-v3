@@ -13,13 +13,13 @@
 MoviePilot v3 → 插件 → 右上角「添加仓库」→ 填下面的地址 → 保存后即可在列表里安装：
 
 ```
-https://github.com/junboss1013/MoviePilot-Plugins
+https://github.com/junboss1013/MoviePilot-Plugins-v3
 ```
 
 也可以直接按插件 ID 安装：
 
 ```bash
-curl -X POST "http://<MP地址>:3000/api/v1/plugin/install/StrmFastCopy?apikey=<你的 APIKEY>&repo_url=https://github.com/junboss1013/MoviePilot-Plugins"
+curl -X POST "http://<MP地址>:3000/api/v1/plugin/install/StrmFastCopy?apikey=<你的 APIKEY>&repo_url=https://github.com/junboss1013/MoviePilot-Plugins-v3"
 ```
 
 ## 仓库结构
