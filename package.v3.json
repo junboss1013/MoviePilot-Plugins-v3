@@ -1,0 +1,16 @@
+{
+  "StrmFastCopy": {
+    "name": "STRM高速同步",
+    "description": "用 alist 原生接口多线程把远端目录里的 .strm 批量镜像到本地，只增不删、支持定时增量。实测 32 并发约 500 文件/秒，适合小雅等几十万 strm 的场景，可替代逐文件 PUT 的同步工具。",
+    "labels": "工具,媒体库,同步",
+    "version": "1.1.0",
+    "icon": "https://raw.githubusercontent.com/junboss1013/MoviePilot-Plugins/main/icons/StrmFastCopy.png",
+    "author": "junboss1013",
+    "level": 1,
+    "system_version": ">=3.2.0,<4",
+    "history": {
+      "v1.1.0": "上架插件市场：默认值改为通用配置，支持直接填 alist Token 跳过登录，定时表达式可自定义，遍历与下载增加 429/503 退避重试。",
+      "v1.0.0": "首个版本：alist /api/fs/list 并发遍历 + /d/ 取内容 + 原子写盘，只增不删。"
+    }
+  }
+}
